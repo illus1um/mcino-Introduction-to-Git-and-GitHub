@@ -3,7 +3,7 @@ Your branch is up to date with 'origin/main'.
 Switched to branch 'main'
 
 $ git merge bug-fix-typo
-Updating ada7c51..a8a3615
+Updating cc76e42..13e9aea
 Fast-forward
- simple-interest.sh | 4 ++--
- 1 file changed, 2 insertions(+), 2 deletions(-)
+ README.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
