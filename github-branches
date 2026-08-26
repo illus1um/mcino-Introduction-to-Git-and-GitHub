@@ -1,0 +1,21 @@
+$ git branch -a -v
+  bug-fix-revert                7ea6a1b Bug fix: use bc instead of expr so simple interest keeps decimal precision
+  bug-fix-typo                  a8a3615 Fix typo 'Addtional' -> 'Additional' and add author username
+* main                          a8a3615 Fix typo 'Addtional' -> 'Additional' and add author username
+  remotes/origin/HEAD           -> origin/main
+  remotes/origin/bug-fix-revert 7ea6a1b Bug fix: use bc instead of expr so simple interest keeps decimal precision
+  remotes/origin/bug-fix-typo   a8a3615 Fix typo 'Addtional' -> 'Additional' and add author username
+  remotes/origin/main           a8a3615 Fix typo 'Addtional' -> 'Additional' and add author username
+
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+
+$ curl -s https://api.github.com/repos/illus1um/mcino-Introduction-to-Git-and-GitHub/branches | grep -E '"name"|"protected"'
+    "name": "bug-fix-revert",
+    "protected": false
+    "name": "bug-fix-typo",
+    "protected": false
+    "name": "main",
+    "protected": false

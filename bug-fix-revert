@@ -1,0 +1,11 @@
+  "number": 10637,
+  "state": "open",
+  "title": "Bug fix: preserve decimal precision in simple-interest.sh",
+  "head": {
+    "label": "illus1um:bug-fix-revert",
+    "ref": "bug-fix-revert",
+      "full_name": "illus1um/mcino-Introduction-to-Git-and-GitHub",
+  "base": {
+    "label": "ibm-developer-skills-network:main",
+    "ref": "main",
+      "full_name": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub",
